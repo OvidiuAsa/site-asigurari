@@ -25,8 +25,7 @@ export default function Hero() {
           transition={{ delay: 0.5 }}
           className="mt-6 text-xl text-slate-300 max-w-2xl"
         >
-          Comparăm ofertele principalilor asiguratori și găsim
-          cea mai bună soluție pentru tine și familia ta.
+          Oferte RCA, CASCO, Locuință, Viață și Business prin Destine Broker de Asigurare și Reasigurare.
         </motion.p>
 
         <div className="mt-10 flex gap-4">

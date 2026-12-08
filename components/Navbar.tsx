@@ -12,9 +12,9 @@ export default function Navbar() {
           <Image
             src="/logo-destine.jpeg"
             alt="Destine Broker"
-            width={80}
-            height={80}
-            className="h-10 w-auto"
+            width={100}
+            height={100}
+            className="h-12 w-auto"
             priority
           />
 
@@ -36,9 +36,12 @@ export default function Navbar() {
           <a href="#contact">Contact</a>
         </nav>
 
-        <button className="bg-blue-600 text-white px-5 py-3 rounded-xl">
-          Solicită ofertă
-        </button>
+        <a
+  href="tel:+40753169842"
+  className="bg-blue-600 text-white px-5 py-3 rounded-xl"
+>
+  Sună acum
+</a>
 
       </div>
     </header>
